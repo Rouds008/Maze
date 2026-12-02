@@ -1,0 +1,81 @@
+:root{
+    --bg: #f4f1ff;
+    --card: #ffffff;
+    --wall: #4b3fa0;
+    --path: #ffffff;
+    --text: #2a2250;
+    --button: #7c6cf0;
+    --button-text: #ffffff;
+}
+@media (prefers-color-scheme: dark){
+    :root{
+        --bg: #16132b;
+        --card: #221e42;
+        --wall: #8f82ff;
+        --path: #2d2858;
+        --text: #f1eeff;
+    }
+}
+body{
+    margin: 0;
+    padding: 16px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+h1{
+    margin: 4px 0;
+    font-size: 1.5rem;
+}
+.info{
+    display: flex;
+    gap: 20px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+canvas{
+    background: var(--card);
+    border-radius: 12px;
+    max-width: 100%;
+    touch-action: none;
+}
+#message{
+    min-height: 1.5em;
+    font-weight: 700;
+}
+.pad{
+    display: grid;
+    grid-template-columns: repeat(3, 64px);
+    grid-template-rows: repeat(2, 64px);
+    gap: 8px;
+}
+.pad button{
+    font-size: 1.6rem;
+    border: 0;
+    border-radius: 14px;
+    background: var(--button);
+    color: var(--button-text);
+    cursor: pointer;
+}
+.pad button:active{
+    transform: scale(0.94);
+}
+#up{
+    grid-column: 2;
+}
+#left{
+    grid-row: 2;
+    grid-column: 1;
+}
+#right{
+    grid-row: 2;
+    grid-column: 3;
+}
+#down{
+    grid-row: 2;
+    grid-column: 2;
+}

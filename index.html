@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maze Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚗 Maze Game</h1>
+
+  <div class="info">
+    <span>Level: <b id="level">1</b></span>
+    <span>Moves: <b id="moves">0</b></span>
+    <span>⭐ <b id="score">0</b></span>
+  </div>
+
+  <canvas id="game" width="340" height="340"></canvas>
+  <div id="message"></div>
+
+  <div class="pad">
+    <button id="up">⬆️</button>
+    <button id="left">⬅️</button>
+    <button id="down">⬇️</button>
+    <button id="right">➡️</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
